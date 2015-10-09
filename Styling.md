@@ -31,3 +31,16 @@ List of available bar styles:
 
 * **animationDurationSeconds**: Duration of the fade animation that is used to show or hide the message view. Setting it to 0 will result in no animation. Default: `0.3`.
 * **backgroundColor**: Background color of the message view. Default: `#EEEEEE`.
+
+
+## Title styles
+
+Use `style.title` property for styling the title label. For example:
+
+```
+view.glyptodon.style.title.color = GlyptodonColor.fromHexString("#455840")
+```
+
+List of available bar styles:
+
+* **color**: Color of the title text. Default: `#666666`.
