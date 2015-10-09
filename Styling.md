@@ -29,4 +29,5 @@ view.glyptodon.style.view.backgroundColor = UIColor.whiteColor()
 
 List of available bar styles:
 
-* **animationDurationSeconds**: Duration of the fade animation that is used to show or hide the message view. Setting it to 0 will result in no animation.
+* **animationDurationSeconds**: Duration of the fade animation that is used to show or hide the message view. Setting it to 0 will result in no animation. Default: `0.3`.
+* **backgroundColor**: Background color of the message view. Default: `#EEEEEE`.
