@@ -6,7 +6,7 @@ One can style a given view by using its `glyptodon.style` property. The styles a
 view.glyptodon.style.view.backgroundColor = UIColor.whiteColor()
 ```
 
-### Default styles for message views
+### Default styles for all message views
 
 One can change default styles for all message views in the app:
 
