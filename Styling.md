@@ -16,7 +16,7 @@ GlyptodonViewDefaultStyles.backgroundColor = UIColor.whiteColor()
 GlyptodonTitleDefaultStyles.color = UIColor.blackColor()
 ```
 
-**Note**: The corresponding property of the view styles must be `nil` in order for default styles to be applied.
+**Note**: The corresponding property of the view style must be `nil` in order for default styles to be applied.
 
 
 ## View styles
