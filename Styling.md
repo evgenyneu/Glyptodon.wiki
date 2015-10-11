@@ -52,7 +52,7 @@ List of available bar styles:
 * **verticalOffset**: Vertical offset of the title relative to the center of the view. If zero the label is aligned exactly at the vertical centre. Default: `0`.
 
 
-## button styles
+## Button styles
 
 Use `style.button` property for styling the button. For example:
 
