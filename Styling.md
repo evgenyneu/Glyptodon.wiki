@@ -1,3 +1,8 @@
+<img src='https://raw.githubusercontent.com/exchangegroup/Glyptodon/master/Graphics/Drawings/Glyptodon_Riha2000.jpg' alt='UI widget for displaying 'no results' message in iOS' width='450'>
+
+*Drawing of a Glyptodon by Pavel Riha. Source: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Glyptodon_(Riha2000).jpg).*
+
+
 ### Styling a single message view
 
 One can style a given view by using its `glyptodon.style` property. The styles are set before the view is shown.
