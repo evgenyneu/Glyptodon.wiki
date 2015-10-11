@@ -8,7 +8,7 @@ view.glyptodon.style.view.backgroundColor = UIColor.whiteColor()
 
 ### Default styles for all message views
 
-One can change default styles for all message views in the app:
+Instead of setting the styles for each individual view one can also change default styles for all message views in the app:
 
 ```Swift
 GlyptodonButtonDefaultStyles.color = GlyptodonColor.fromHexString("#7CB06F")
