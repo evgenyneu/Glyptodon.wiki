@@ -51,3 +51,22 @@ List of available bar styles:
 * **shadowOffset**: Text shadow offset. Default: `nil`.
 * **verticalOffset**: Vertical offset of the title relative to the center of the view. If zero the label is aligned exactly at the vertical centre. Default: `0`.
 
+
+## button styles
+
+Use `style.button` property for styling the button. For example:
+
+```
+view.glyptodon.style.button.font = UIFont.preferredFontForTextStyle(UIFontTextStyleBody)
+```
+
+List of available bar styles:
+
+* **color**: Color of the button title. Default: `#007AFF`.
+* **color**: Color of the button title when it's tapped. Default: `#007AFF33`.
+* **font**: Font of the button title. Default: dynamic type `UIFontTextStyleBody`.
+* **horizontalMargin**: Horizontal margin between the button and the edge of the view. Default: `15`.
+* **numberOfLines**: The maximum number of lines in the button title. Default: `5`.
+* **shadowColor**: Color of text shadow. Default: `nil`.
+* **shadowOffset**: Text shadow offset. Default: `nil`.
+* **verticalMargin**: Vertical margin between the title and the button. Default: `20`.
