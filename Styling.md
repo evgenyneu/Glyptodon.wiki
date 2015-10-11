@@ -46,8 +46,8 @@ List of available bar styles:
 * **color**: Color of the title text. Default: `#666666`.
 * **font**: Font of the title text. Default: dynamic type `UIFontTextStyleTitle1`.
 * **horizontalMargin**: Horizontal margin between the title and the edge of the view. Default: `15`.
-* ** numberOfLines**: The maximum number of lines in the title. Default: `5`.
-* ** shadowColor**: Color of text shadow. Default: `nil`.
-* ** shadowOffset**: Text shadow offset. Default: `nil`.
-* ** verticalOffset**: Vertical offset of the title relative to the center of the view. If zero the label is aligned exactly at the vertical centre. Default: `0`.
+* **numberOfLines**: The maximum number of lines in the title. Default: `5`.
+* **shadowColor**: Color of text shadow. Default: `nil`.
+* **shadowOffset**: Text shadow offset. Default: `nil`.
+* **verticalOffset**: Vertical offset of the title relative to the center of the view. If zero the label is aligned exactly at the vertical centre. Default: `0`.
 
