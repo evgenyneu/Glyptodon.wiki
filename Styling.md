@@ -23,7 +23,7 @@ GlyptodonTitleDefaultStyles.color = UIColor.blackColor()
 
 View styles describe the appearance and behaviour of the whole message view. One can use `style.view` property for styling the message view. For example:
 
-```
+```Swift
 view.glyptodon.style.view.backgroundColor = UIColor.whiteColor()
 ```
 
@@ -37,7 +37,7 @@ List of available bar styles:
 
 Use `style.title` property for styling the title label. For example:
 
-```
+```Swift
 view.glyptodon.style.title.color = GlyptodonColor.fromHexString("#455840")
 ```
 
@@ -56,7 +56,7 @@ List of available bar styles:
 
 Use `style.button` property for styling the button. For example:
 
-```
+```Swift
 view.glyptodon.style.button.font = UIFont.preferredFontForTextStyle(UIFontTextStyleBody)
 ```
 
