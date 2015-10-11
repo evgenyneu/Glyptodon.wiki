@@ -63,7 +63,7 @@ view.glyptodon.style.button.font = UIFont.preferredFontForTextStyle(UIFontTextSt
 List of available bar styles:
 
 * **color**: Color of the button title. Default: `#007AFF`.
-* **color**: Color of the button title when it's tapped. Default: `#007AFF33`.
+* **colorHighlighted**: Color of the button title when it's tapped. Default: `#007AFF33`.
 * **font**: Font of the button title. Default: dynamic type `UIFontTextStyleBody`.
 * **horizontalMargin**: Horizontal margin between the button and the edge of the view. Default: `15`.
 * **numberOfLines**: The maximum number of lines in the button title. Default: `5`.
